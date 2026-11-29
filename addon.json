@@ -15,5 +15,6 @@
 		"LICENSE.md",
 		"lua/ulib/modules/what_is_this.txt"
 	],
-	"workshopid": 557962238
+	"workshopid": 557962238,
+	"version": "0.0.0.1"
 }
